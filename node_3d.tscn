@@ -1,0 +1,144 @@
+[gd_scene format=3 uid="uid://c6ug72xwt0p8j"]
+
+[ext_resource type="PackedScene" uid="uid://drhg3h5dk81yo" path="res://Models/detail-barrier-strong-type-a.glb" id="1_cdqbm"]
+[ext_resource type="PackedScene" uid="uid://cycejeuo1lfp7" path="res://Models/detail-barrier-type-a.glb" id="2_imku0"]
+[ext_resource type="PackedScene" uid="uid://ddst30v0wpd4s" path="res://Models/road-asphalt-straight.glb" id="3_wlxy5"]
+[ext_resource type="PackedScene" uid="uid://2egfiltsx7hm" path="res://Models/road-asphalt-corner-outer.glb" id="4_3v7ru"]
+[ext_resource type="PackedScene" uid="uid://bs23wmqctgogh" path="res://Models/road-asphalt-corner-inner.glb" id="5_tcnuu"]
+[ext_resource type="PackedScene" uid="uid://be4ccppahow0y" path="res://Models/road-asphalt-side.glb" id="6_tuemg"]
+[ext_resource type="PackedScene" uid="uid://cfqx1px6mpywu" path="res://Models/road-dirt-straight.glb" id="7_i0g27"]
+[ext_resource type="PackedScene" uid="uid://ig1lffd51p2s" path="res://Models/grass.glb" id="8_ealrb"]
+[ext_resource type="PackedScene" uid="uid://deu5aqxwk00q1" path="res://Models/truck-green.glb" id="9_jsnrv"]
+[ext_resource type="PackedScene" uid="uid://dmya0qoh4wn2k" path="res://Models/pallet-small.glb" id="10_lggff"]
+[ext_resource type="PackedScene" uid="uid://bblb8bjj0ucu1" path="res://Models/truck-flat.glb" id="11_s0gvp"]
+[ext_resource type="PackedScene" uid="uid://8hl1hfvppjvt" path="res://Models/truck-green-cargo.glb" id="12_vxd74"]
+
+[node name="Node3D" type="Node3D" unique_id=806488007]
+
+[node name="Road" type="Node" parent="." unique_id=720958530]
+
+[node name="detail-barrier-strong-type-a2" parent="Road" unique_id=724469404 instance=ExtResource("1_cdqbm")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 5.6755185, 0, -0.0006044507)
+
+[node name="detail-barrier-type-a2" parent="Road" unique_id=1513626947 instance=ExtResource("2_imku0")]
+transform = Transform3D(0.0635744, 0, -0.9979771, 0, 1, 0, 0.9979771, 0, 0.0635744, 5.2033014, 0, -0.5668601)
+
+[node name="detail-barrier-type-a3" parent="Road" unique_id=1083710606 instance=ExtResource("2_imku0")]
+transform = Transform3D(-0.11060161, 0, -0.99386483, 0, 1, 0, 0.99386483, 0, -0.11060161, 5.1365633, 0, 0.5087501)
+
+[node name="road-asphalt-straight4" parent="Road" unique_id=2014191750 instance=ExtResource("3_wlxy5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.30564, 0, -0.03)
+
+[node name="road-asphalt-straight2" parent="Road" unique_id=347409154 instance=ExtResource("3_wlxy5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.345, 0, -0.035)
+
+[node name="road-asphalt-straight3" parent="Road" unique_id=1044859442 instance=ExtResource("3_wlxy5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.316, 0, -0.03)
+
+[node name="road-asphalt-corner-outer2" parent="Road" unique_id=1867275556 instance=ExtResource("4_3v7ru")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3683882, 0, 0.46576774)
+
+[node name="road-asphalt-corner-inner2" parent="Road" unique_id=65854628 instance=ExtResource("5_tcnuu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.366, 0, -0.524)
+
+[node name="road-asphalt-side2" parent="Road" unique_id=1481773460 instance=ExtResource("6_tuemg")]
+transform = Transform3D(-0.99999845, 0, -0.0017453741, 0, 1, 0, 0.0017453741, 0, -0.99999845, 2.3391612, 0, -0.534821)
+
+[node name="road-asphalt-side3" parent="Road" unique_id=497516135 instance=ExtResource("6_tuemg")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.3698995, 0, 0.4648846)
+
+[node name="road-asphalt-straight5" parent="Road" unique_id=611408913 instance=ExtResource("3_wlxy5")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.870338, 0, 3.4559917)
+
+[node name="road-asphalt-straight6" parent="Road" unique_id=42270652 instance=ExtResource("3_wlxy5")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.8753386, 0, 1.4553897)
+
+[node name="road-asphalt-straight7" parent="Road" unique_id=2059979647 instance=ExtResource("3_wlxy5")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.8703384, 0, 2.4663515)
+
+[node name="road-dirt-straight2" parent="Road" unique_id=578509558 instance=ExtResource("7_i0g27")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.299815, 0, -0.03761208)
+
+[node name="road-dirt-straight3" parent="Road" unique_id=1426829181 instance=ExtResource("7_i0g27")]
+transform = Transform3D(0.9528579, 0, 0, 0, 1, 0, 0, 0, 1, 7.23522, 0, -0.03761208)
+
+[node name="Grass" type="Node" parent="." unique_id=1101057541]
+
+[node name="grass6" parent="Grass" unique_id=425197185 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.076734, 3.3563652, 0, 3.435522)
+
+[node name="grass7" parent="Grass" unique_id=1561248245 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.345732, 0, 2.3855643)
+
+[node name="grass8" parent="Grass" unique_id=294472069 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.1575873, 4.345732, 0, 3.392052)
+
+[node name="grass9" parent="Grass" unique_id=902102360 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.291332, 0, 2.4091525)
+
+[node name="grass10" parent="Grass" unique_id=173949098 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.1278164, 5.291332, 0, 3.407742)
+
+[node name="grass3" parent="Grass" unique_id=383427029 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1.0100778, 0, 0, 0, 1, 0, 0, 0, 1, 5.291332, 0, 1.43219)
+
+[node name="grass2" parent="Grass" unique_id=102358433 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.296253, 0, 1.4311575)
+
+[node name="grass4" parent="Grass" unique_id=578231547 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.3563652, 0, 1.4311575)
+
+[node name="grass5" parent="Grass" unique_id=1825111433 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.0242401, 3.3563652, 0, 2.4343066)
+
+[node name="grass11" parent="Grass" unique_id=1784355247 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.076734, 6.286774, 0, 3.435522)
+
+[node name="grass12" parent="Grass" unique_id=1347595804 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.276141, 0, 2.3855643)
+
+[node name="grass13" parent="Grass" unique_id=679095691 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.1575873, 7.276141, 0, 3.392052)
+
+[node name="grass14" parent="Grass" unique_id=661003779 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.221741, 0, 2.4091525)
+
+[node name="grass15" parent="Grass" unique_id=1861311769 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.1278164, 8.221741, 0, 3.407742)
+
+[node name="grass16" parent="Grass" unique_id=1667688804 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1.0100778, 0, 0, 0, 1, 0, 0, 0, 1, 8.221741, 0, 1.43219)
+
+[node name="grass17" parent="Grass" unique_id=50450423 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.226662, 0, 1.4311575)
+
+[node name="grass18" parent="Grass" unique_id=1485539428 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.286774, 0, 1.4311575)
+
+[node name="grass19" parent="Grass" unique_id=1981737079 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.0242401, 6.286774, 0, 2.4343066)
+
+[node name="grass20" parent="Grass" unique_id=1194201585 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.22008, 0, 0.46871626)
+
+[node name="grass21" parent="Grass" unique_id=1616274213 instance=ExtResource("8_ealrb")]
+transform = Transform3D(1.0100778, 0, 0, 0, 1, 0, 0, 0, 1.0427636, 8.22008, 0, -0.5082463)
+
+[node name="truck-green2" parent="." unique_id=82510564 instance=ExtResource("9_jsnrv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8645192, -0.011943936, 1.6933681)
+
+[node name="pallet-small2" parent="." unique_id=117376077 instance=ExtResource("10_lggff")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.913316, 0, 1.5791857)
+
+[node name="truck-flat2" parent="." unique_id=2006247413 instance=ExtResource("11_s0gvp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4640732, 0, 2.2667305)
+
+[node name="truck-green-cargo2" parent="." unique_id=205319559 instance=ExtResource("12_vxd74")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.462452, -0.0020309687, 2.6450233)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=2101299462]
+transform = Transform3D(-0.82264465, 0.103514664, -0.5590533, -0.003612673, 0.9823148, 0.18720213, 0.5685445, 0.15602049, -0.80772203, 1.136669, 2.0496452, -1.5002185)
+fov = 93.38683
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1312880618]
+transform = Transform3D(-0.99998796, -0.0040170453, -0.0028376856, -0.0048674177, 0.891047, 0.453885, 0.00070523476, 0.4538933, -0.89105576, 3.5580842, 2.9530778, -3.0152357)
